@@ -2,6 +2,13 @@
 
 A cinematic travel research and planning web app. Dream, decide, and remember every journey.
 
+## Live demo & status
+
+- **Demo:** none yet.
+- **Status (checked 2026-12-21):** ❌ Not deployed.
+
+To make it live: import the repo in Vercel (framework: Next.js) and deploy. No keys are needed: Open-Meteo and OSRM are free and keyless, and `NEXT_PUBLIC_MAPBOX_TOKEN` is optional.
+
 ## Getting Started
 
 ```bash
